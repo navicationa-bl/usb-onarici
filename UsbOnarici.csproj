@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AssemblyName>UsbOnarici</AssemblyName>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <RootNamespace>UsbOnarici</RootNamespace>
+    <Version>1.0.0</Version>
+    <Product>USB Onarıcı</Product>
+    <Description>Bozuk diskte sağlam alana bölüm açma ve format atmadan veri kurtarma aracı</Description>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+
+</Project>
